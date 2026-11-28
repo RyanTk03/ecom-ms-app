@@ -8,5 +8,5 @@ import tech.tokorayane.billingservice.models.Product;
 @FeignClient(name = "inventory-service")
 public interface InventoryServiceRestClient {
     @GetMapping("/products/{id}")
-    Product getProduct(@PathVariable Long id);
+    Product getProduct(@PathVariable String id);
 }
